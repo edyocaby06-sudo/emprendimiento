@@ -1,4 +1,4 @@
-package ejemplo2;
+package emprendimeinto;
 
 import java.sql.*;
 import java.util.Scanner;
